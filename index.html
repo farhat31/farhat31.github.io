@@ -1,15 +1,16 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Farhat Ahamed | Portfolio</title>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Press+Start+2P&display=swap" rel="stylesheet">
+<!-- <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Press+Start+2P&display=swap" rel="stylesheet"> -->
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css"></head><body>
 <header class="nav"><div class="wrap">
  <a class="logo" href="#top">F.A.</a>
- <a class="l on" data-s="top" href="#top">Home</a><a class="l" data-s="experience" href="#experience">Experience</a><a class="l" href="projects.html">Projects</a>
+ <a class="l on" data-s="top" href="#about">Home</a><a class="l" data-s="experience" href="#experience">Experience</a><a class="l" href="projects.html">Projects</a>
  <a class="l right" data-s="contact" href="#contact">Contact</a>
 </div></header>
 <main>
-<section id="top" class="hero" aria-label="Opening painting">
+<!-- <section id="top" class="hero" aria-label="Opening painting">
  <svg viewBox="0 0 1000 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
   <g class="layer" style="--d:.2s;--y:60px"><path d="M0 470Q250 430 500 455T1000 440V600H0Z" fill="#f2dfb5"/><path d="M0 500Q300 470 600 495T1000 480V600H0Z" fill="#e8cf9a"/></g>
   <g class="layer" style="--d:.9s"><rect y="-60" width="1000" height="420" fill="#bfe6f5"/><circle cx="800" cy="130" r="50" fill="#fff3c4"/></g>
@@ -20,7 +21,32 @@
    <path class="bird" style="--b:0s" d="M0 150q10-12 20 0q10-12 20 0"/><path class="bird" style="--b:-4s" d="M0 210q8-10 16 0q8-10 16 0"/><path class="bird" style="--b:-8s" d="M0 100q8-10 16 0q8-10 16 0"/></g></g>
  </svg>
  <h1>Farhat's Portfolio</h1><div class="cue">Scroll</div>
+</section> -->
+
+<section id="top" class="hero" aria-label="Opening painting">
+  <div class="painting" aria-hidden="true">
+    <img class="layer sea"      src="images/sea.png"      alt="" style="--delay:.6s;   --y:40px">
+    <img class="layer sky"      src="images/sky.png"      alt="" style="--delay:.3s;  --y:-40px">
+    <img class="layer mountain" src="images/mountain.png" alt="" style="--delay:0s; --y:-40px">
+    <img class="layer grass"    src="images/grass.png"    alt="" style="--delay:.9s; --y:40px">
+    <img class="layer tree"     src="images/tree.png"     alt="" style="--delay:1.2s; --y:-40px">
+    <img class="layer flowers"  src="images/flowers.png"  alt="" style="--delay:1.5s;   --y:40px">
+
+    <svg class="birds" viewBox="0 0 1000 600" preserveAspectRatio="xMidYMid slice">
+      <g fill="none" stroke="#16303e" stroke-width="3" stroke-linecap="round">
+        <path class="bird" style="--b:0s"  d="M0 150q10-12 20 0q10-12 20 0"/>
+        <path class="bird" style="--b:-4s" d="M0 210q8-10 16 0q8-10 16 0"/>
+        <path class="bird" style="--b:-8s" d="M0 100q8-10 16 0q8-10 16 0"/>
+      </g>
+    </svg>
+  </div>
+  <div class="blur" aria-hidden="true"></div>
+  <h1>Farhat's Portfolio</h1>
+  <a class="scroll-cue" href="#about" aria-label="Scroll down"><span></span></a>
 </section>
+</section>
+
+
 
 <section class="s" id="about"><div class="wrap">
  <h2>About me</h2>
