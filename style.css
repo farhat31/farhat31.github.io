@@ -203,3 +203,22 @@ h2 { font-size: clamp(1.8rem, 4vw, 2.6rem); }
 .logo { font-size: 1.5rem; font-weight: 600; }
 .item time { font-size: .95rem; font-weight: 600; bottom: -42px; }
 .photo, .project .shot { font-size: .9rem; }
+
+.tl-item .card ul{
+  height: 240px;          
+  overflow-y: auto;
+  overscroll-behavior: contain;   
+  scrollbar-width: thin;
+  scrollbar-color: var(--navy) transparent;
+}
+.item .card::-webkit-scrollbar { width: 8px; }
+.item .card::-webkit-scrollbar-thumb {
+  background: var(--navy);
+  border-radius: 8px;
+}
+.item .card::-webkit-scrollbar-track { background: transparent; }
+
+.exp time {
+  font-size: .85rem;
+  font-family: monospace
+}
